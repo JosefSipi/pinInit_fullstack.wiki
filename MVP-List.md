@@ -16,24 +16,28 @@
 > * When user isn't logged in they will only be able to view a page for about 5 second until a pop up will appear that will prompt them to log in or create an account in PinInit. This prompt will also pop up if any feature on the page is attempted except login or sign up.
 > * Logged in user will have user specific features available to them.
 
-### 3. Pins/shares/boards (2days)
+### 3. Boards (1 day)
 
-> * When logged in user can pin/save a photo from their home page to one of their boards
+> * When logged in user can pin/save a photo from their home page to one of their boards.
 > * When logged in users can create a board to which they can pin photos from their feed or upload them from a local file
+
+### 4. Pins/shares (1 days)
+
+> * When logged in user can pin any post.
 > * Each new pin will require a title, photo, description, optional link (photo's origin)
 
 
-### 4. Follows & User Feed (2days)
+### 5. Follows & User Feed (2days)
 
 > * If logged in user's can follow each other.
 > * User's home feed will be rendered depending on their specified interested from creating the account (the home feed table, will be updated depending on the number of shares, pins or explicit views the user has while logged in).
 > * Logged in users can view other user's profiles which includes boards, pins, when navigating to specific boards, bio, follows and following.
 
-### 5. Comments & likes (1.5 day)
-> * Logged in user's will able to comment on and like pins form all other users.
-> * Comments on pins can be liked by logged in users or additional comments can be added to that comment, user's can also report photos, and mark comments either helpful or not.
+### 6. Comments & likes (1.5 day)
+> * Logged in user's will be able to comment on and like pins from all other users.
+> * Comments on pins can be liked by logged in users or additional comments can be added to that comment.
 
-### 6. Search (2 day)
+### 7. Search (2 day)
 
 > * User's will have the option to search the home feed for topics or other users.
 > * When searching, a dropdown menu will display the results from matching key words/titles and matching user names.
@@ -46,3 +50,4 @@
 > * User will have a table that is updated depending on the titles/categories of the post's they pin, like comment, or explicitly view.
 > * Upon signing up user will be prompted with questions to help profile them (which will seed category table) to know what to put on their home feed.
 > * When they log in for the first time they will be prompted with pop ups next to features giving directions for that feature.
+> * Logged in user's can report photos, and mark comments either helpful or not.
