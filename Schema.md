@@ -30,8 +30,9 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
-| `media_content` | text | not null |
-| `uploader_id` | integer | not null, indexed |
+| `pin_type` | text | not null |
+| `uploader_id` | integer | indexed |
+| `original_pinner_id` | integer | indexed |
 | `title` | string | not null |
 | `description` | text | limit: 500 |
 | `board_id` | integer | not null, indexed|
@@ -39,6 +40,10 @@
 | `updated_at` | datetime | not null|
 * index on `uploader_id`
 * index on `board_id`
+* indexed on `original_pinner_id`
+* `uploader_id` will exist if the pin's content was uploaded as apposed to repined from another user
+* `pin_type` this will either be "repined" or "original"
+* `original_pinner_id` will indicate the user_id of the pin's origin
 
 `likes`
 | column name | data type | details |
