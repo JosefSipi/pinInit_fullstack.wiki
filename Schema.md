@@ -27,14 +27,12 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
-| `pin_type` | text | not null |
 | `ori_added_by_id` | integer | indexed |
 | `title` | string | not null |
 | `description` | text | limit: 500 |
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 * `ori_added_by_id` user id of the user who originally pinned it
-* `pin_type` this will either be "repined" or "original"
 
 ## `boards_pins_joins`
 | column name | data type | details |
