@@ -82,8 +82,8 @@
        },
 
        session: {
+           currentUser_id: 2 
            comment: 3 // will display the current user's comments first if viewing a post they commented on
-           like: 
        },
 
        errors: {
