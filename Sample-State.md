@@ -79,9 +79,18 @@
                     }
              }
 
-       }    
+       },
 
+       session: {
+           comment: 3 // will display the current user's comments first if viewing a post they commented on
+           like: 
+       },
 
-     
+       errors: {
+           login: [ "Invalid username or password" ],
+           creatingPin_board: [ "Invalid field" ]
+       }
+  
+
 }
 ```
