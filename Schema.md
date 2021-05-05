@@ -1,4 +1,4 @@
-`users`
+# # `users`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary key |
@@ -13,7 +13,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`boards`
+## `boards`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -23,7 +23,7 @@
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 
-`pins`
+## `pins`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -36,14 +36,14 @@
 * `ori_added_by_id` user id of the user who originally pinned it
 * `pin_type` this will either be "repined" or "original"
 
-`boards_pins_joins`
+## `boards_pins_joins`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `pin_id` | integer | not null, indexed|
 | `board_id` | integer | not null, indexed|
 
 
-`likes`
+## `likes`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -55,7 +55,7 @@
 * `likeable_id` this will be the id of a comment or pin
 * `likeable_type` this will be "comment" or "pin"
 
-`comments`
+## `comments`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -68,7 +68,7 @@
 * `pin_id` the id of the pin on which the comment was made
 * `parent_comment_id` this will be the id of a parent comment or null if it doesn't exist
 
-`follows`
+## `follows`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -79,7 +79,7 @@
 
 # Bonuses
 
-`profiler`
+## `profiler`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -87,7 +87,7 @@
 | `key_words` | string | not null|
 
 
-`reported_photos`
+## `reported_photos`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
@@ -96,7 +96,7 @@
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 
-`comments`
+## `comments`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `commented_id` | integer | not null, indexed, foreign key|
