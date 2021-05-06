@@ -27,19 +27,29 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
-| `ori_added_by_id` | integer | indexed |
+| `pinner_id` | integer | indexed |
 | `title` | string | not null |
 | `description` | text | limit: 500 |
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
-* `ori_added_by_id` user id of the user who originally pinned it
+* `pinner_id` user id of the user who originally created pin
+
+## `repins`
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary_key|
+| `board_id` | integer | not null, foreign key|
+| `pin_id` | integer | not null, foreign key|
+* connects a board to a pin (a repin)
 
 ## `boards_pins_joins`
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
+| `id` | integer | not null, primary_key|
 | `pin_id` | integer | not null, indexed|
 | `board_id` | integer | not null, indexed|
-
+| `notes` | text |  |
+* `notes` a user can add a note to a pin on a specific board (notes can only be made on pin's of the current user and are only visible to current user)
 
 ## `likes`
 | column name | data type | details |
@@ -71,9 +81,13 @@
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
 | `follower_id` | integer | not null, indexed, foreign key |
-| `followee_id` | integer | not null, indexed, foreign key |
+| `follow_id` | integer | not null, indexed, foreign key| 
+| `follow_type` | string | not null|
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
+* `follower_id` id of the user that is doing the following
+* `follow_id` an id for this specific follow type
+* `follow_type` would be "board" or "user"
 
 # Bonuses
 
