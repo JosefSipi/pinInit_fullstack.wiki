@@ -81,9 +81,13 @@
 
        },
 
+       ui: {
+             loading: false // a boolean indicating if content is currently in the process of loading
+             modal: "signup" // would be false if modal isn't displayed or include; 
+       },
+
        session: {
            currentUser_id: 2 
-           comment: 3 // will display the current user's comments first if viewing a post they commented on
        },
 
        errors: {
