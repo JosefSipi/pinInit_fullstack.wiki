@@ -27,20 +27,12 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
-| `pinner_id` | integer | indexed |
+| `pinner_id` | integer | indexed, foreign key |
 | `title` | string | not null |
 | `description` | text | limit: 500 |
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 * `pinner_id` user id of the user who originally created pin
-
-## `repins`
-| column name | data type | details |
-| ----------- | ----------- | ----------- |
-| `id` | integer | not null, primary_key|
-| `board_id` | integer | not null, foreign key|
-| `pin_id` | integer | not null, foreign key|
-* connects a board to a pin (a repin)
 
 ## `boards_pins_joins`
 | column name | data type | details |
@@ -81,13 +73,13 @@
 | ----------- | ----------- | ----------- |
 | `id` | integer | not null, primary_key |
 | `follower_id` | integer | not null, indexed, foreign key |
-| `follow_id` | integer | not null, indexed, foreign key| 
-| `follow_type` | string | not null|
+| `followable_id` | integer | not null, indexed, foreign key| 
+| `followable_type` | string | not null|
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 * `follower_id` id of the user that is doing the following
-* `follow_id` an id for this specific follow type
-* `follow_type` would be "board" or "user"
+* `followable_id` an id for this specific follow type
+* `followable_type` would be "board" or "user"
 
 # Bonuses
 
