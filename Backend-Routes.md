@@ -3,4 +3,6 @@
 ### HTML
 * GET/ StaticPagesController#root
 
-### API Endpints
+### API Endpoints
+
+#### `users`
