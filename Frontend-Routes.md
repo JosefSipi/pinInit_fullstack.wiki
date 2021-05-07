@@ -3,7 +3,7 @@
   * App
     * `[Main Component]`
 
-
+The following routes will exist with the app component and will render the following components in `[Main Component]` above
 
 #### If not logged in:
 * `/`
@@ -14,12 +14,23 @@
       * `AboutLink`
       * `BusinessLink`
       * `BlogLink`
-* `/login`
-
-
-
 
 #### If logged in:
-
-#### Either:
-
+* `/`
+  * `CreatePinButton`
+  * `HelpButton`
+  * `HeaderBar`
+    * `HomeButton`
+    * `TodayButton`
+    * `SearchBar`
+    * `NotificationButton`
+    * `DMButton`
+    * `CurrentUserProfileButton`
+    * `AccountsDropDown`
+      * `/add-account`
+        * `CreatNewAccountButton`
+* `/today`
+  * `DilyInspirationContent`
+* `/user`
+  * `userInfo`
+  * `userBoards`
