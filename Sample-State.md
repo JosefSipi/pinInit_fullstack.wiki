@@ -83,7 +83,7 @@
        },
 
        ui: {
-             loading: false // a boolean indicating if content is currently in the process of loading
+             loading: false, // a boolean indicating if content is currently in the process of loading
              modal: "signup" // would be false if modal isn't displayed or include; 
        },
 
