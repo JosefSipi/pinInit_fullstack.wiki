@@ -68,17 +68,27 @@ The following routes will exist with the app component and will render the follo
   * `BackButton`
   * `SomeUserInfo`
   * `ContinueButton`
-
-
-
         * `EditProfile`
-        * ``
+
 * `/today`
   * `DilyInspirationContent`
-* `/user`
+
+* `/user/:userId`
+  * `usersInfo`
+  * `MessageButton`
+  * `FollowButton`
+  * `CreatedPinsButton`
+  * `CreatedBoardsButton`
+  * `ProfileButton`
+    * `BloackButton`
+    * `ReportButton`
+
+* `/user/currentUser`
   * `userInfo`
   * `userBoards`
   * `CreatePin&BoardDropdown`
     * `CreatePinButton`
     * `CreateBoardButton`
   * `SortBoardDropdown`
+  * `ShareButtonDropDown`
+  * `EditProfileButton` - link to `/settings/edit-profile`
