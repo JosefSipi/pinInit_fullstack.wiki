@@ -6,10 +6,10 @@
 
 #### If not logged in:
 * `/`
- * `SplashContent`
-  * `LogInButton`
-  * `SignUp Button`
-  * `LoginHeader`
+  * `SplashContent`
+   * `LogInButton`
+   * `SignUp Button`
+   * `LoginHeader`
 * `/login`
 
 
