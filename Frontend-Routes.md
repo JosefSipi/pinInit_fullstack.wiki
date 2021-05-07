@@ -7,9 +7,9 @@
 #### If not logged in:
 * `/`
   * `SplashContent`
-   * `LogInButton`
-   * `SignUp Button`
-   * `LoginHeader`
+    * `LogInButton`
+    * `SignUp Button`
+    * `LoginHeader`
 * `/login`
 
 
