@@ -23,6 +23,12 @@ The following routes will exist with the app component and will render the follo
     * `HomeButton`
     * `TodayButton`
     * `SearchBar`
+      * `SearchOptionButton`
+        * `AllPinsOp`
+        * `Videos`
+        * `People`
+        * `Boards`
+        * `YourPins`
     * `NotificationButton`
     * `DMButton`
     * `CurrentUserProfileButton`
@@ -46,10 +52,18 @@ The following routes will exist with the app component and will render the follo
           * `HomeFeedTunerButton`
             * `/settings/edit`
           * `/settings/claim`
-          * `/settings/notifications
-          * `/settings/privacy
-          * `/settings/security
-          * `/settings/apps
+          * `/settings/notifications`
+          * `/settings/privacy`
+          * `/settings/security`
+          * `/settings/apps`
+      * `ConvertToBusinessButton`
+      * `SettingsButton`
+      * `TuneYourHomeFeedButton`
+      * `InstallTheChromeAppButton`
+      * `GetHelpButton`
+      * `SeeTermsAndPrivacyButton`
+      * `LogOutButton`
+
 * `/close-account`
   * `BackButton`
   * `SomeUserInfo`
@@ -64,3 +78,7 @@ The following routes will exist with the app component and will render the follo
 * `/user`
   * `userInfo`
   * `userBoards`
+  * `CreatePin&BoardDropdown`
+    * `CreatePinButton`
+    * `CreateBoardButton`
+  * `SortBoardDropdown`
