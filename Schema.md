@@ -61,12 +61,12 @@
 | `id` | integer | not null, primary_key |
 | `commenter_id` | integer | not null, indexed, foreign key |
 | `body` | text | not null, limit: 500 |
-| `pin_id` | integer | not null, indexed, foreign key |
-| `parent_comment_id` | integer | indexed, foreign key|
+| `commentable_id` | integer | not null, indexed, foreign key |
+| `commentable_type` | string | not null|
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
-* `pin_id` the id of the pin on which the comment was made
-* `parent_comment_id` this will be the id of a parent comment or null if it doesn't exist
+* `commentable_id` the id of the "pin" or "comment" on which it was made
+* `commentable_type` this will be "pin" or "comment"
 
 ## `follows`
 | column name | data type | details |
