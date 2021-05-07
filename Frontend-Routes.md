@@ -1,15 +1,21 @@
 #### Organization of Frontend Components:
 * Root
-  * second
-  * first
+ * App
+   * 
 
 
 #### If not logged in:
 * `/`
-> * first 
-> * second
+ * `SplashContent`
+  * `LogInButton`
+  * `SignUp Button`
+  * `LoginHeader`
+* `/login`
+
+
 
 
 #### If logged in:
 
 #### Either:
+
