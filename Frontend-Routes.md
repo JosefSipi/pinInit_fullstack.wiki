@@ -29,6 +29,36 @@ The following routes will exist with the app component and will render the follo
     * `AccountsDropDown`
       * `/add-account`
         * `CreatNewAccountButton`
+      * `/settings`
+        * `EditProfileButton`
+        * `AccountSettingButton`
+          * `/settings/account-settings`
+            * `PrefilledEmailForm`
+            * `EditPasswordForm`
+            * `ChangePasswordButton`
+            * `Country/RegionDropdown`
+            * `LanguageDropDown`
+            * `GenderRadioButtons`
+            * `CreateAccountButton`
+            * `ConvertAccountButton`
+            * `DeactivateAccountButton`
+            * `DeleteAccountButton`
+          * `HomeFeedTunerButton`
+            * `/settings/edit`
+          * `/settings/claim`
+          * `/settings/notifications
+          * `/settings/privacy
+          * `/settings/security
+          * `/settings/apps
+* `/close-account`
+  * `BackButton`
+  * `SomeUserInfo`
+  * `ContinueButton`
+
+
+
+        * `EditProfile`
+        * ``
 * `/today`
   * `DilyInspirationContent`
 * `/user`
