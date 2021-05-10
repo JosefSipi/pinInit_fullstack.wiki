@@ -4,7 +4,7 @@
 | `id` | integer | not null, primary key |
 | `email` | string | not null, unique |
 | `f_name` | string | not null |
-| `l_name` | string |  |
+| `l_name` | string | not null |
 | `username` | string | not null, unique (>2 && <21 ) |
 | `bio` | text |  |
 | `age` | integer | not null |
