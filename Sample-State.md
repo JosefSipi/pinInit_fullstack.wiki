@@ -78,6 +78,20 @@
                          followerId: 1,
                          followeeId: 3,
                     }
+             },
+             Likes: {
+                  1: {
+                    id: 1
+                    liker_id: 5,
+                    likeable_id: 3,
+                    likeable_type: "comment"
+                  },
+                  2: {
+                    id: 2
+                    liker_id: 4,
+                    likeable_id: 2,
+                    likeable_type: "like"
+                  }
              }
 
        },
