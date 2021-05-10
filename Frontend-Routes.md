@@ -92,6 +92,10 @@ The following routes will exist with the app component and will render the follo
   * `shareButton` - share dropdown
   * `allBoardPins` 
 
-
-
+* `/pins/pinId`
+  * `pinInfo`
+  * `commentsTab`
+  * `photosTab`
+  * `saveButton`
+  * `boardDropdown` - current users boards to which they can save the pin
 
