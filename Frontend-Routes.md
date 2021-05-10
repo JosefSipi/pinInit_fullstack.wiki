@@ -11,9 +11,8 @@ The following routes will exist with the app component and will render the follo
     * `NavHeader` 
       * `LoginHeader`
       * `SignUp Button`
-      * `AboutLink`
-      * `BusinessLink`
-      * `BlogLink`
+      * `githubLink`
+      * `linkedinLink`
 
 #### If logged in:
 * `/`
@@ -85,7 +84,8 @@ The following routes will exist with the app component and will render the follo
 
 * `/user/currentUser`
   * `userInfo`
-  * `userBoards`
+     * `/user/currentUser/pins` - link to all pins by current user
+  * `/user/board` - each of the user's boards will have a link that routes to that board
   * `CreatePin&BoardDropdown`
     * `CreatePinButton`
     * `CreateBoardButton`
