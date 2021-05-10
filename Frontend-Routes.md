@@ -74,21 +74,24 @@ The following routes will exist with the app component and will render the follo
 
 * `/user/:userId`
   * `usersInfo`
-  * `MessageButton`
-  * `FollowButton`
-  * `CreatedPinsButton`
-  * `CreatedBoardsButton`
-  * `ProfileButton`
-    * `BloackButton`
+  * `MessageButton` - if not current user and if current user is following user
+  * `FollowButton` - only if not current user, will be black and read "following" if following, will read "follow" and be red if not
+  * `CreatedPinsBoardDropDown` - if current user
+     * `CreatedBoardsButton`
+     * `CreatedPinsButton`
+  * `SortBoardDropdown` - if current user
+  * `ProfileButton` - if not current user
+    * `BlockButton`
     * `ReportButton`
-
-* `/user/currentUser`
-  * `userInfo`
-     * `/user/currentUser/pins` - link to all pins by current user
-  * `/user/board` - each of the user's boards will have a link that routes to that board
-  * `CreatePin&BoardDropdown`
-    * `CreatePinButton`
-    * `CreateBoardButton`
-  * `SortBoardDropdown`
   * `ShareButtonDropDown`
-  * `EditProfileButton` - link to `/settings/edit-profile`
+  * `EditProfileButton` - link to `/settings/edit-profile` - if current user
+
+* `/user/:userId/:boardId`
+  * `userInfo` - avatar, first and last name
+  * `numFollower` - total follows of this board
+  * `shareButton` - share dropdown
+  * `allBoardPins` 
+
+
+
+
